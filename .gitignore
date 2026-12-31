@@ -1,9 +1,0 @@
-node_modules
-dist
-public/pdfjs
-public/fonts
-test-results
-playwright-report
-test.log
-.claude
-dist-*
